@@ -8,6 +8,35 @@
 - report
   - progress | problems| plans | questions
 
+## my workflow
+
+https://github.com/molab-itp/Exodus-private.git
+a guide to setup self-hosted git repo
+
+https://github.com/molab-itp/moPhoto-private.git
+Share your photos from your device to the web free from big company social media
+
+https://github.com/molab-itp/99-Black-Power.git
+Create and track code for building a Black Power movement.
+
+https://github.com/molab-itp/99-HO-States.git
+What will the USnA look like in 2028?
+
+## inspiration
+
+https://ekeneijeoma.com/  
+ Ekene Ijeoma is a Nigerian-American conceptual artist
+
+https://en.wikipedia.org/wiki/Ai_Weiwei/  
+ Chinese contemporary artist, documentarian and activist.
+https://www.aiweiwei.com/
+Expressing oneself is a part of being human.
+To be deprived of a voice is to be told you are
+not a participant in society;
+ultimately it is a denial of humanity.
+
+https://www.britannica.com/biography/Ai-Weiwei
+
 ## Swift language creation and evolution
 
 - [Chris_Lattner](https://en.wikipedia.org/wiki/Chris_Lattner)
