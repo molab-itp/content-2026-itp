@@ -32,8 +32,7 @@
     <!-- To be deprived of a voice is to be told you are
     not a participant in society;
     ultimately it is a denial of humanity. -->
-
-https://www.britannica.com/biography/Ai-Weiwei
+  - https://www.britannica.com/biography/Ai-Weiwei
 
 ## Swift language creation and evolution
 
