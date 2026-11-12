@@ -29,9 +29,9 @@
   - Chinese contemporary artist, documentarian and activist.
 - https://www.aiweiwei.com/
   - Expressing oneself is a part of being human.
-    To be deprived of a voice is to be told you are
+    <!-- To be deprived of a voice is to be told you are
     not a participant in society;
-    ultimately it is a denial of humanity.
+    ultimately it is a denial of humanity. -->
 
 https://www.britannica.com/biography/Ai-Weiwei
 
