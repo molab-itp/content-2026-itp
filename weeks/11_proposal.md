@@ -26,7 +26,7 @@
 - https://ekeneijeoma.com/
   - Ekene Ijeoma is a Nigerian-American conceptual artist
 - https://en.wikipedia.org/wiki/Ai_Weiwei/
-- Chinese contemporary artist, documentarian and activist.
+  - Chinese contemporary artist, documentarian and activist.
 - https://www.aiweiwei.com/
   - Expressing oneself is a part of being human.
     To be deprived of a voice is to be told you are
