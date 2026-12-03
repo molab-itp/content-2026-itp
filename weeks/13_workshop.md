@@ -52,7 +52,6 @@
 - [Build native apps for iPhone and Android with Skip](https://skip.tools/)
   - [blog official-swift-sdk-for-android](https://skip.tools/blog/official-swift-sdk-for-android/)
   - "Swift on Android is available today, it has official backing by the Swift project, and it is here to stay."
-
 - [swift.org](https://www.swift.org/)
 
 ## Homework Week13
