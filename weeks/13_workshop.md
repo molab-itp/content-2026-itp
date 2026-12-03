@@ -37,7 +37,7 @@
 
 ## MoGallery AI Assisted Update
 
-- [MoGallery ai-Firestore](https://github.com/molab-itp/98-MoGallery-Private/tree/ai-Firestore)
+- [MoGallery](https://github.com/molab-itp/98-MoGallery-Private)
 - details
   - [using cursor ai ](https://cursor.com/home)
   - /Users/jht2/Documents/projects/\_molab-repos/a-98/98-MoGallery-Private/ai-chat-log.txt
