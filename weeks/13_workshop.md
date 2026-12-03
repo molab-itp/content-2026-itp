@@ -19,8 +19,10 @@
 
 - https://github.com/jht1900/DICE-App-Prep
   - DICE: a platform for exploring art, learning, and computer science.
+  - app store: https://apps.apple.com/us/app/dice-video-mixer/id1347427207
 - https://github.com/jht1900/SongClips
   - Use SongClips to divide up any song in your Music library into individual clips.
+  - app store: -stalled-
 
 ## my workflow
 
