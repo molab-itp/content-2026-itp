@@ -4,6 +4,32 @@
 
 ## Questions
 
+## from Paul Hudson
+
+- https://www.kickstart.tools/pricing
+  - Kickstart brings the business around your app into one place...
+  - Use Kickstart's core planning, reviews, analytics, TestFlight, marketing, and build tools
+- https://github.com/twostraws/Unwrap/
+  - Unwrap is an app that helps you learn Swift faster and more effectively.
+  - updated and open source.
+- https://apps.apple.com/gb/app/mancala-strategy-board-game/id6833701066
+  - Mancala: Strategy Board Game
+
+## revived apps
+
+## my workflow
+
+- https://github.com/molab-itp/Exodus-private.git
+  - a guide to setup self-hosted git repo
+- https://github.com/molab-itp/moPhoto-private.git
+  - Share your photos from your device to the web free from big company social media
+- https://github.com/molab-itp/99-Black-Power.git
+  - Create and track code for building a Black Power movement.
+- https://github.com/molab-itp/99-HO-States.git
+  - What will the USnA look like in 2028?
+- https://github.com/jht1493-gmail/jht-site/tree/master/jht-instag-md
+  - Migrated from https://www.instagram.com/johnhenrythompson1493
+
 ## MoGallery AI Assisted Update
 
 - [MoGallery ai-Firestore](https://github.com/molab-itp/98-MoGallery-Private/tree/ai-Firestore)
