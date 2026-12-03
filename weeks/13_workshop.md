@@ -17,6 +17,11 @@
 
 ## revived apps
 
+- https://github.com/jht1900/DICE-App-Prep
+  - DICE: a platform for exploring art, learning, and computer science.
+- https://github.com/jht1900/SongClips
+  - Use SongClips to divide up any song in your Music library into individual clips.
+
 ## my workflow
 
 - https://github.com/molab-itp/Exodus-private.git
