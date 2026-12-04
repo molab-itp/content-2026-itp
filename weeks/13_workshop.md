@@ -62,7 +62,7 @@
   - prepare final project presentation
     - documentation is complete
       - include reference to all sources
-      - lessions learned
+      - lessons learned
       - note possible next steps
     - app buildable
     - app is testable by other person
